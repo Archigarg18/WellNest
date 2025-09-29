@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wellnest</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      color: #666;
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    .container {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+      padding: 25px;
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .section-title {
+      font-weight: 600;
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+    }
+
+    .progress-bar {
+      height: 10px;
+      border-radius: 6px;
+      background: #ddd;
+      overflow: hidden;
+      margin: 10px 0 20px;
+    }
+
+    .progress {
+      height: 100%;
+      width: 60%; /* Example progress */
+      background: linear-gradient(90deg, #6a5acd, #7fffd4);
+    }
+
+    .reminder-box {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 20px 0;
+      text-align: center;
+      font-weight: 600;
+      background: #fefefe;
+    }
+
+    .reminder-box span {
+      color: #b22222;
+    }
+
+    .wellness-tip {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #444;
+      text-align: center;
+    }
+
+    .mood {
+      font-size: 2rem;
+      margin: 15px 0;
+      text-align: center;
+    }
+
+    .sleep-time {
+      font-size: 1rem;
+      margin-bottom: 15px;
+      color: #333;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>WELLNEST</h1>
+  <p class="subtitle">TRACK HABITS. STAY HEALTHY. LIVE STRESSFREE.</p>
+
+  <div class="container">
+    <!-- Left Card -->
+    <div class="card">
+      <p class="section-title">WATER</p>
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+
+      <p class="section-title">SLEEP</p>
+
+      <div class="reminder-box">🔔 REMINDERS</div>
+      <p class="wellness-tip">💡 Get at least 8 hours of sleep</p>
+    </div>
+
+    <!-- Right Card -->
+    <div class="card">
+      <p class="section-title">Sleep</p>
+      <p class="sleep-time">🌙 7h 30m</p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 75%;"></div>
+      </div>
+
+      <div class="mood">😊</div>
+      <div class="reminder-box"><span>Reminders:</span> Don’t forget to drink water!</div>
+      <p class="wellness-tip">💡 Wellness tip: Get at least 8 hours of sleep</p>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
